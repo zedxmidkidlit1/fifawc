@@ -1,0 +1,6 @@
+{
+  "name": "FIFA World Cup Companion",
+  "description": "Interactive tournament center for the FIFA World Cup, featuring match highlights, full replays, live statistics, schedules, brackets, and team spotlights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

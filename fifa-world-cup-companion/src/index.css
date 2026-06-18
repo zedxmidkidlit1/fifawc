@@ -1,0 +1,136 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Work+Sans:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-primary-fixed-dim: #abcfbb;
+  --color-on-surface: #e2e2e2;
+  --color-outline-variant: #414844;
+  --color-on-secondary: #3a3000;
+  --color-inverse-on-surface: #2f3131;
+  --color-surface-tint: #abcfbb;
+  --color-outline: #8b928d;
+  --color-secondary-container: #ffdb3c;
+  --color-on-error: #690005;
+  --color-secondary: #fff9ef;
+  --color-on-primary-container: #749684;
+  --color-on-primary-fixed-variant: #2d4d3e;
+  --color-surface-container-highest: #333535;
+  --color-background: #121414;
+  --color-primary-container: #0b2d20;
+  --color-primary: #abcfbb;
+  --color-secondary-fixed-dim: #e9c400;
+  --color-surface-variant: #333535;
+  --color-inverse-primary: #446555;
+  --color-on-surface-variant: #c1c8c2;
+  --color-surface-container-low: #1a1c1c;
+  --color-on-tertiary-fixed: #410002;
+  --color-on-tertiary: #690005;
+  --color-surface-container-high: #282a2b;
+  --color-on-secondary-fixed-variant: #544600;
+  --color-tertiary-fixed: #ffdad6;
+  --color-on-background: #e2e2e2;
+  --color-inverse-surface: #e2e2e2;
+  --color-surface: #121414;
+  --color-tertiary-fixed-dim: #ffb4ab;
+  --color-error: #ffb4ab;
+  --color-on-error-container: #ffdad6;
+  --color-on-secondary-container: #725f00;
+  --color-on-primary-fixed: #002115;
+  --color-on-tertiary-container: #ff4e44;
+  --color-surface-dim: #121414;
+  --color-surface-container: #1e2020;
+  --color-tertiary: #ffb4ab;
+  --color-on-secondary-fixed: #221b00;
+  --color-error-container: #93000a;
+  --color-surface-bright: #37393a;
+  --color-on-tertiary-fixed-variant: #93000a;
+  --color-secondary-fixed: #ffe16d;
+  --color-primary-fixed: #c6ebd7;
+  --color-surface-container-lowest: #0c0f0f;
+  --color-tertiary-container: #570003;
+  --color-on-primary: #153629;
+
+  --font-sans: "Work Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-headline: "Montserrat", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+  --font-display: "Montserrat", sans-serif;
+}
+
+body {
+  background-color: #0b2d20; /* Stadium Deep Green Base as requested */
+  color: #e2e2e2;
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+.glass-panel {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.glass-overlay {
+  background: rgba(18, 20, 20, 0.7);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.stadium-gradient {
+  background: radial-gradient(circle at top center, #1a4d3a 0%, #0c0f0f 100%);
+}
+
+.stadium-glow {
+  box-shadow: 0 0 40px -10px rgba(171, 207, 187, 0.2);
+}
+
+.glossy-primary {
+  background: linear-gradient(180deg, rgba(255,255,255,0.15) 0%, rgba(255,255,255,0) 100%), #fecc0c; /* Trophy Yellow-Gold */
+}
+
+/* Custom scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #414844;
+  border-radius: 10px;
+}
+
+/* Hide scrollbars but keep functionality */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none; /* IE/Edge */
+  scrollbar-width: none; /* Firefox */
+}
+
+/* Material Symbols config */
+.material-symbols-outlined {
+  font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+}
+
+/* Animation utilities */
+.pulse-red {
+  animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: .5; transform: scale(1.15); }
+}
+
+.live-pulse {
+  animation: live-pulse-anim 1.5s ease-in-out infinite alternate;
+}
+
+@keyframes live-pulse-anim {
+  0% { opacity: 0.6; }
+  100% { opacity: 1; }
+}
